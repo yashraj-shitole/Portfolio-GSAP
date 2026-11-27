@@ -12,7 +12,7 @@ export default defineConfig({
     target: 'es2022',
     sourcemap: true,
     rollupOptions: {
-      output: { manualChunks: { gsap: ['gsap', '@gsap/react'], framer: ['framer-motion'] } },
+      output: { manualChunks: { gsap: ['gsap'] } },
     },
   },
 })
