@@ -536,7 +536,8 @@
           "label": "Architecture",
           "url": "https://github.com/yashraj-shitole/GlidrScreen/blob/main/docs/ARCHITECTURE.md"
         }
-      ]
+      ],
+      "weekend": true
     },
     {
       "id": "glidr",
@@ -624,7 +625,8 @@
           "label": "Launch page",
           "url": "https://github.com/yashraj-shitole/GlidrSite"
         }
-      ]
+      ],
+      "weekend": true
     },
     {
       "id": "dattayog",
@@ -979,7 +981,8 @@
           "Documentation",
           "Refactoring"
         ]
-      }
+      },
+      "weekend": true
     },
     {
       "id": "athena",
@@ -1067,7 +1070,233 @@
           "Documentation",
           "Refactoring"
         ]
-      }
+      },
+      "weekend": true
+    },
+    {
+      "id": "kalakaar",
+      "name": "Kalakaar Tattoo",
+      "tagline": "Website for a tattoo studio.",
+      "description": "A website for Kalakaar Tattoo, a tattoo studio, presenting its services, artists and work.",
+      "role": "Developer",
+      "year": 2024,
+      "duration": "",
+      "team": "",
+      "url": "https://kalakaartattoo.com/",
+      "githubUrl": "https://github.com/yashraj-shitole/Kalakaar-Tatto-F",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "source": "portfolio",
+      "pushedAt": null,
+      "techStack": [
+        {
+          "name": "React",
+          "category": "other"
+        },
+        {
+          "name": "Vite",
+          "category": "other"
+        },
+        {
+          "name": "TailwindCSS",
+          "category": "other"
+        },
+        {
+          "name": "React Router",
+          "category": "other"
+        },
+        {
+          "name": "Material Tailwind",
+          "category": "other"
+        }
+      ],
+      "features": [
+        "Services and artist profiles",
+        "Gallery with a full-screen image viewer",
+        "Paginated Instagram video embeds",
+        "Testimonials slider and studio location"
+      ],
+      "challenges": [],
+      "results": [],
+      "accentColor": "#c2410c"
+    },
+    {
+      "id": "spotify-clone",
+      "name": "Spotify Clone",
+      "tagline": "Web player built on the Spotify Web API.",
+      "description": "A web player that loads a playlist from the Spotify Web API and plays track previews.",
+      "role": "Developer",
+      "year": null,
+      "duration": "",
+      "team": "",
+      "url": null,
+      "githubUrl": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "source": "portfolio",
+      "pushedAt": null,
+      "techStack": [
+        {
+          "name": "HTML",
+          "category": "other"
+        },
+        {
+          "name": "CSS",
+          "category": "other"
+        },
+        {
+          "name": "JavaScript",
+          "category": "other"
+        },
+        {
+          "name": "Spotify Web API",
+          "category": "other"
+        }
+      ],
+      "features": [
+        "Playlist loaded from the Spotify Web API",
+        "Track preview playback",
+        "Album art with a background colour taken from it"
+      ],
+      "challenges": [],
+      "results": [],
+      "accentColor": "#c2410c"
+    },
+    {
+      "id": "minimal-portfolio",
+      "name": "Minimal Portfolio",
+      "tagline": "An earlier, minimal personal portfolio.",
+      "description": "A one-page personal portfolio with smooth scrolling and scroll-triggered animation.",
+      "role": "Developer",
+      "year": null,
+      "duration": "",
+      "team": "",
+      "url": "https://minimalportfolio1.netlify.app/",
+      "githubUrl": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "source": "portfolio",
+      "pushedAt": null,
+      "techStack": [
+        {
+          "name": "HTML",
+          "category": "other"
+        },
+        {
+          "name": "CSS",
+          "category": "other"
+        },
+        {
+          "name": "JavaScript",
+          "category": "other"
+        },
+        {
+          "name": "Locomotive Scroll",
+          "category": "other"
+        },
+        {
+          "name": "AOS",
+          "category": "other"
+        }
+      ],
+      "features": [
+        "Smooth scrolling",
+        "Scroll-triggered animation",
+        "Selected work and about sections"
+      ],
+      "challenges": [],
+      "results": [],
+      "accentColor": "#c2410c"
+    },
+    {
+      "id": "weather-app",
+      "name": "Weather App",
+      "tagline": "Current weather for any city.",
+      "description": "Search a location to see its current weather, using the OpenWeatherMap API.",
+      "role": "Developer",
+      "year": 2023,
+      "duration": "",
+      "team": "",
+      "url": "https://showmeweathernow.netlify.app/",
+      "githubUrl": "https://github.com/yashraj-shitole/Weatherforcasting-website",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "source": "portfolio",
+      "pushedAt": null,
+      "techStack": [
+        {
+          "name": "HTML",
+          "category": "other"
+        },
+        {
+          "name": "CSS",
+          "category": "other"
+        },
+        {
+          "name": "JavaScript",
+          "category": "other"
+        },
+        {
+          "name": "OpenWeatherMap API",
+          "category": "other"
+        }
+      ],
+      "features": [
+        "Search by location",
+        "Temperature, conditions, humidity and wind speed",
+        "Imagery that follows the conditions",
+        "Message for unknown locations"
+      ],
+      "challenges": [],
+      "results": [],
+      "accentColor": "#c2410c"
+    },
+    {
+      "id": "crypto-landing",
+      "name": "Crypto Landing Page",
+      "tagline": "A UI design turned into a web page, with a 3D model.",
+      "description": "A landing page for \"Curra\", built from a UI design, with an interactive 3D model.",
+      "role": "Developer",
+      "year": 2023,
+      "duration": "",
+      "team": "",
+      "url": "https://ui-to-webpage-project2.netlify.app/",
+      "githubUrl": "https://github.com/yashraj-shitole/Ui_design_to_website_project1",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "source": "portfolio",
+      "pushedAt": null,
+      "techStack": [
+        {
+          "name": "HTML",
+          "category": "other"
+        },
+        {
+          "name": "CSS",
+          "category": "other"
+        },
+        {
+          "name": "JavaScript",
+          "category": "other"
+        },
+        {
+          "name": "model-viewer",
+          "category": "other"
+        }
+      ],
+      "features": [
+        "Rotatable 3D model",
+        "Hero and partner sections",
+        "Desktop layout only"
+      ],
+      "challenges": [],
+      "results": [],
+      "accentColor": "#c2410c"
     }
   ],
   "education": [

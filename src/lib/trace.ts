@@ -4,7 +4,7 @@ import { data } from '../data'
 export const SHEETS = [
   { id: 'top', title: 'Cover' },
   { id: 'experience', title: 'Timeline' },
-  { id: 'projects', title: 'Systems' },
+  { id: 'projects', title: 'Vibe coded' },
   { id: 'parts', title: 'Parts list' },
   { id: 'education', title: 'Revisions' },
   { id: 'contact', title: 'Contact' },
@@ -40,7 +40,7 @@ const today = new Date()
 const startYears = [
   ...data.education.map((e) => e.start),
   ...data.experience.map((x) => x.start),
-  ...data.projects.map((p) => String(p.year)),
+  ...data.projects.flatMap((p) => (p.year ? [String(p.year)] : [])),
 ].map((d) => Number(d.slice(0, 4)))
 
 const FIRST_YEAR = Math.min(...startYears)
@@ -121,14 +121,17 @@ const datedProjects: TimelineItem[] = data.projects.flatMap((p): TimelineItem[] 
 export const TIMELINE = [...education, ...work, ...datedProjects].sort((a, b) => a.start - b.start)
 
 /** Projects dated by year only count for that whole year. */
-export const YEAR_PROJECTS = data.projects
-  .filter((p) => !parseDuration(p.duration))
-  .map((p) => ({
-    name: shortName(p.name),
-    start: monthIndex(p.year, 1),
-    end: monthIndex(p.year, 12),
-    stack: tools(p.techStack.map((t) => t.name)),
-  }))
+export const YEAR_PROJECTS = data.projects.flatMap((p) => {
+  if (!p.year || parseDuration(p.duration)) return []
+  return [
+    {
+      name: shortName(p.name),
+      start: monthIndex(p.year, 1),
+      end: monthIndex(p.year, 12),
+      stack: tools(p.techStack.map((t) => t.name)),
+    },
+  ]
+})
 
 export const ALL_TOOLS = [
   ...new Set([...TIMELINE, ...YEAR_PROJECTS].sort((a, b) => a.start - b.start).flatMap((i) => i.stack)),

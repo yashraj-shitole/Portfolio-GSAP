@@ -39,7 +39,8 @@ export const ProjectSchema = z.object({
   tagline: z.string(),
   description: z.string(),
   role: z.string(),
-  year: z.number(),
+  // Null when the build year is not known.
+  year: z.number().nullable(),
   duration: z.string(),
   team: z.string(),
   url: z.string().nullable(),
@@ -47,7 +48,7 @@ export const ProjectSchema = z.object({
   language: z.string().nullable(),
   stars: z.number(),
   topics: z.array(z.string()),
-  source: z.enum(['github', 'resume']),
+  source: z.enum(['github', 'resume', 'portfolio']),
   pushedAt: z.string().nullable(),
   techStack: z.array(TechItemSchema),
   features: z.array(z.string()),
@@ -55,6 +56,8 @@ export const ProjectSchema = z.object({
   results: z.array(z.string()),
   accentColor: z.string(),
   featured: z.boolean().optional(),
+  /** Shown under "Weekend vibe coded projects" instead of the parts list. */
+  weekend: z.boolean().optional(),
   metrics: z.array(z.object({ label: z.string(), value: z.string() })).optional(),
   links: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),
 })

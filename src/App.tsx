@@ -31,16 +31,19 @@ export default function App() {
         <Revisions />
         <Contact />
       </main>
-      <div className="hud" aria-hidden="true">
-        <div>
-          <span className="mono">SHEET</span>
-          <b>{`0${active} / 0${SHEETS.length - 1}`}</b>
+      {/* Hidden on the cover, where it would sit over the portrait controls. */}
+      {active > 0 && (
+        <div className="hud" aria-hidden="true">
+          <div>
+            <span className="mono">SHEET</span>
+            <b>{`0${active} / 0${SHEETS.length - 1}`}</b>
+          </div>
+          <div>
+            <span className="mono">TITLE</span>
+            <b>{SHEETS[active].title}</b>
+          </div>
         </div>
-        <div>
-          <span className="mono">TITLE</span>
-          <b>{SHEETS[active].title}</b>
-        </div>
-      </div>
+      )}
     </>
   )
 }

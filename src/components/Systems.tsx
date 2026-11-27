@@ -1,11 +1,14 @@
-// Featured projects as block diagrams that can be stepped through.
+// Weekend projects: those with a block diagram can be stepped through, the rest are listed below.
 import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { data } from '../data'
 import { SYSTEMS, type SystemSpec } from './systemSpecs'
+import { ProjectRows } from './ProjectRows'
 import { SheetHead } from './SheetHead'
 
 const SECONDS_PER_STEP = 1.5
+
+const withoutDiagram = data.projects.filter((p) => p.weekend && !SYSTEMS.some((s) => s.id === p.id))
 
 function SystemCard({ spec }: { spec: SystemSpec }) {
   const project = data.projects.find((p) => p.id === spec.id)
@@ -114,10 +117,15 @@ export function Systems() {
   return (
     <section id="projects" className="sec">
       <div className="wrap">
-        <SheetHead n={2} title="Shipped systems" lead="Don't read about them. Run them." />
+        <SheetHead
+          n={2}
+          title="Weekend vibe coded projects"
+          lead="Run the Glidr diagrams to see how they work, or open a line for the others."
+        />
         {SYSTEMS.map((spec) => (
           <SystemCard key={spec.id} spec={spec} />
         ))}
+        <ProjectRows projects={withoutDiagram} prefix="W" />
       </div>
     </section>
   )
